@@ -4,4 +4,5 @@ This is a build-only repository to help us distribute this project to our commun
 
 ## Get Started:
 **SteamVR, HTC Vive, Valve Index, and other SteamVR compatible devices**
+
 To get started you'll need a virtual reality ready PC, VR headset (HMD), and a standing/room-scale play-space.

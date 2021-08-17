@@ -8,4 +8,4 @@ This is a build-only repository to help distribute this project to our communiti
 To get started you'll need a virtual reality ready pc, a virtual reality headset (HMD), and a standing/room-scale play-space.
 
 ## Roadmap:
-In the coming months we will be focusing this project into a goal-oriented learning product. 
+In the coming months we will be focusing this project into a goal-oriented learning product by adding narration, audio, and a few activities for the user to complete. We are also in the process of migrating this project to SteamVR 2.0, and possibly Unity's XR toolkit. 
